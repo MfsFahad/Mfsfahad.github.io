@@ -9,11 +9,13 @@ A modern, dark-mode portfolio website built with **React + Tailwind CSS + Vite**
 - ⚛️ React 18
 - 🎨 Tailwind CSS 3
 - ⚡ Vite 5
+- 🧭 React Router 7
 - 🔤 Google Fonts: Orbitron, Exo 2, JetBrains Mono
 
 ## Features
 
-- ✅ Sticky animated navbar with active section tracking
+- ✅ Short home page, with a separate page for each section
+- ✅ Sticky navbar that highlights the current page
 - ✅ Hero with particle canvas + neural-network connections
 - ✅ Animated typing role switcher
 - ✅ Scroll-reveal animations on all sections
@@ -21,14 +23,15 @@ A modern, dark-mode portfolio website built with **React + Tailwind CSS + Vite**
 - ✅ Project filter by category
 - ✅ Education timeline
 - ✅ English / Japanese language switch
-- 🚧 Contact form (design only, does not send messages yet)
+- ✅ Contact form that sends messages through Formspree
+- ✅ Publication list with links to the papers
 - ✅ Fully responsive (mobile-first)
 - ✅ SEO meta tags
 
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 20+
 - npm or yarn
 
 ### Install & Run
@@ -67,15 +70,19 @@ src/
 │   ├── Hero.jsx         # Particle canvas + typing animation
 │   ├── About.jsx        # Story + profile card
 │   ├── Skills.jsx       # Skill bars + tech badges
+│   ├── SelectedWork.jsx # Three highlights on the home page
+│   ├── Publications.jsx # Paper list on the Research page
 │   ├── Projects.jsx     # Filterable project grid
 │   ├── Research.jsx     # Research section
 │   ├── Education.jsx    # Timeline
-│   ├── Content.jsx      # YouTube channel + videos
+│   ├── BeyondResearch.jsx # Diecast cars, YouTube and mentoring
 │   ├── Contact.jsx      # Form + social links
 │   └── Footer.jsx
 ├── hooks/
 │   └── useScrollReveal.js  # IntersectionObserver hook
 ├── i18n/                # English and Japanese text
+├── routes.js            # List of pages
+├── publications.js      # Papers and citation numbers
 ├── App.jsx
 ├── main.jsx
 └── index.css            # Tailwind + custom CSS

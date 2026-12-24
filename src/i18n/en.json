@@ -5,7 +5,7 @@
     "projects": "Projects",
     "research": "Research",
     "education": "Education",
-    "content": "Content",
+    "beyond": "Beyond Research",
     "contact": "Contact",
     "downloadCV": "Download CV"
   },
@@ -19,15 +19,26 @@
       "Car Enthusiast"
     ],
     "description": "Bridging the gap between intelligent algorithms and physical systems. Working at the frontier of <cv>Mechatronics</cv>, <ml>Control Engineering</ml>, and <rob>Robotics</rob> at TUAT.",
+    "goal": "<b>Seeking internships</b> in robotics or automotive R&D. <b>Long-term goal:</b> a Ph.D. or research role.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me",
-    "scroll": "Scroll",
     "stats": [
       { "value": "6", "label": "Publications" },
-      { "value": "279", "label": "Citations" },
+      { "value": "{{citations}}", "label": "Citations", "scholar": true },
       { "value": "MEXT", "label": "Scholarship" },
       { "value": "11th", "label": "IRDC 2023" }
     ]
+  },
+  "home": {
+    "title": "Selected Work",
+    "mastersLabel": "Master's research · TUAT",
+    "mastersText": "Making a mobile robot arm respond gently to contact, so it can cut soft, flexible foam.",
+    "researchLink": "See my research",
+    "paperLabel": "Review article · {{count}} citations",
+    "paperText": "A review article I co-authored on digital twins in robotics. Heliyon, 2023.",
+    "roverLabel": "11th worldwide · IRDC 2023",
+    "roverText": "I led the CAD team that designed our rover for the International Rover Design Challenge.",
+    "projectsLink": "See all projects"
   },
   "about": {
     "sectionLabel": "01 / About Me",
@@ -36,7 +47,7 @@
     "p1": "I'm <name>Md Fahad Sahed</name>, a Master's student at <tuatlink>Tokyo University of Agriculture and Technology (TUAT)</tuatlink>, <aislink>Dept. of Advanced Interdisciplinary Science</aislink>, specializing in robotics and mechatronics. My research focuses on <cyan>mobile robotic manipulators</cyan> and the integration of <cyan>digital twin technology</cyan> for real-time control, optimization, and intelligent task execution. In the lab, my work centers on implementing <cyan>impedance control</cyan> and digital twin frameworks on mobile manipulator platforms.",
     "p2": "I hold a B.Sc. in <mtelink>Dept. of Mechatronics Engineering</mtelink> from <ruetlink>Rajshahi University of Engineering & Technology (RUET)</ruetlink>, Bangladesh (November 2023). Beyond the academic curriculum, I was actively involved in extracurricular projects, including <marslink>Mars rover design</marslink>, a student formula concept car, and various robotic systems. As <teal>Vice President of the Robotic Society of RUET</teal>, I organized multiple robotics competitions at both the local and national levels, helping foster a stronger robotics culture within the university and beyond. I also received a <violet>Best Volunteer Award</violet> during my undergraduate years.",
     "p3": "My work has been recognized through several honors: the <mextlink>MEXT Scholarship</mextlink> for my graduate studies in Japan, two Technical Merit Scholarships during my bachelor's program, and an <teal>11th-place global finish</teal> in the <irdclink>International Rover Design Challenge (IRDC) 2023</irdclink>. To date, my research has resulted in 6 publications — 2 journal articles and 4 conference papers. I have also participated in the <cyan>FLOuRISH International Joint Program</cyan> at the <tumlink>Technical University of Munich</tumlink>, Germany. Additionally, I serve as a Teaching Assistant for the Communication Science course at TUAT, and as an academic advisor at <tachlink>Tachikawa Metropolitan High School</tachlink> in Tokyo.",
-    "p4": "Since October 2024, I have been mentoring students from various countries on academic and scholarship preparation. I also run <ytlink>Fahad's JapanXP | YouTube</ytlink>, a channel covering MEXT scholarship guidance, life in Japan, unboxing, and travel. I am currently seeking <violet>internship opportunities</violet> in robotics or automotive R&D, with long-term aspirations toward a Ph.D. or a research role at a leading robotics company.",
+    "p4": "Since October 2024, I have been mentoring students from various countries on academic and scholarship preparation. I also run <ytlink>Fahad's JapanXP | YouTube</ytlink>, a channel where I unbox diecast car models and share Japan's car culture. I am currently seeking <violet>internship opportunities</violet> in robotics or automotive R&D, with long-term aspirations toward a Ph.D. or a research role at a leading robotics company.",
     "info": {
       "location": { "label": "Location", "value": "Tokyo, Japan" },
       "institution": { "label": "Institution", "value": "Tokyo University of Agriculture and Technology" },
@@ -95,7 +106,7 @@
       },
       "thesisDT": {
         "title": "Digital Twin for Serial Manipulators",
-        "description": "Undergraduate thesis developing a ROS-based AI-assisted twin-sync mechanism to address temporal decay of actuator feedback, achieving optimal fidelity between digital twin and physical robot. Results published in Heliyon.",
+        "description": "Undergraduate thesis developing a ROS-based AI-assisted twin-sync mechanism to address temporal decay of actuator feedback, achieving optimal fidelity between digital twin and physical robot.",
         "metrics": { "type": "Type", "tools": "Tools", "year": "Year" }
       },
       "marsRover": {
@@ -159,7 +170,7 @@
         "description": "Bachelor's degree in Mechatronics Engineering, graduated First Class with CGPA 3.38/4.00. Focused on robotics, control systems, and mechanical design. Recipient of multiple Technical Merit Scholarships.",
         "highlights": [
           "Mars Rover — IRDC 2023, 11th Place Globally (Team Ogrodoot)",
-          "Thesis: Digital Twin for Serial Manipulators (Published in Heliyon)",
+          "Thesis: Digital Twin for Serial Manipulators",
           "Student Formula Concept Car (SAE specification)",
           "Vice President, Robotic Society of RUET (2022–2023)"
         ]
@@ -192,7 +203,10 @@
       "emailPlaceholder": "your@email.com",
       "subjectPlaceholder": "Research collaboration, opportunity...",
       "messagePlaceholder": "Tell me about your project or opportunity...",
-      "submit": "Send Message"
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "sent": "Thank you! Your message has been sent.",
+      "error": "Sorry, your message could not be sent. Please email me directly:"
     }
   },
   "research": {
@@ -202,8 +216,12 @@
     "subtitle": "Ongoing and published research at TUAT Mizuuchi Laboratory and RUET.",
     "status": {
       "active": "Active",
-      "published": "Published"
+      "complete": "Complete"
     },
+    "publications": "Publications",
+    "readPaper": "Read paper",
+    "citedBy": "Cited by {{count}}",
+    "pubType": { "review": "Review article", "journal": "Journal article", "conference": "Conference paper" },
     "mastersThesis": {
       "label": "Master's Thesis — TUAT",
       "institution": "Tokyo University of Agriculture and Technology · Mizuuchi Laboratory",
@@ -226,31 +244,19 @@
     "undergradThesis": {
       "label": "Undergraduate Thesis — RUET",
       "title": "Digital Twin for Serial Manipulators",
-      "description": "Developed a ROS-based AI-assisted digital twin synchronisation mechanism for serial robotic manipulators, addressing temporal decay of actuator feedback signals. Published in Heliyon (Elsevier), 2023.",
-      "citation": "Heliyon (Elsevier) · 180+ Citations"
+      "description": "Developed a ROS-based AI-assisted digital twin synchronisation mechanism for serial robotic manipulators, addressing temporal decay of actuator feedback signals."
     }
   },
-  "content": {
-    "sectionLabel": "06 / Content",
-    "title": "Fahad's",
-    "titleHighlight": "JapanXP",
-    "subtitle": "Sharing life in Japan, MEXT scholarship guidance, and engineering experiences through YouTube.",
-    "channelDesc": "MEXT guidance · Life in Japan · Engineering · Travel",
+  "beyond": {
+    "sectionLabel": "06 / Beyond Research",
+    "title": "Beyond",
+    "titleHighlight": "Research",
+    "subtitle": "What I enjoy outside the lab: cars, diecast models, and helping other students.",
+    "diecastTitle": "Diecast Cars & Car Culture",
+    "diecastText": "I collect diecast car models and unbox them on my YouTube channel, Fahad's JapanXP. I also film car events around Tokyo.",
     "watchChannel": "Visit Channel",
-    "videos": [
-      {
-        "title": "How I Got the MEXT Scholarship",
-        "description": "A step-by-step breakdown of my MEXT scholarship journey — from the initial paperwork to arriving in Japan as a graduate researcher."
-      },
-      {
-        "title": "Life as an International Student at TUAT",
-        "description": "What it's really like studying robotics and mechatronics at a Japanese national university as a foreign student."
-      },
-      {
-        "title": "Robotics Lab Tour — Mizuuchi Laboratory",
-        "description": "A look inside our research lab, the mobile manipulator platform, and what a typical day of robotics research looks like."
-      }
-    ]
+    "mentoringTitle": "MEXT Scholarship Mentoring",
+    "mentoringText": "Since October 2024, I have been a volunteer mentor for students from various countries, helping with MEXT scholarship applications and academic preparation."
   },
   "footer": {
     "copyright": "© {{year}} Fahad Sahed · Built with React + Tailwind"

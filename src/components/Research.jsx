@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { useScrollReveal } from '../hooks/useScrollReveal'
+import Publications from './Publications'
 
 export default function Research() {
   const ref = useScrollReveal()
@@ -144,15 +145,14 @@ export default function Research() {
               </div>
               <div className="flex flex-col items-end gap-2 flex-shrink-0">
                 <span className="text-xs font-mono bg-slate-400/10 text-slate-400 border border-slate-400/20 px-2.5 py-0.5 rounded-full whitespace-nowrap">
-                  ✓ {t('research.status.published')}
-                </span>
-                <span className="text-xs text-violet-300 font-semibold text-right whitespace-nowrap">
-                  {t('research.undergradThesis.citation')}
+                  ✓ {t('research.status.complete')}
                 </span>
               </div>
             </div>
           </div>
         </div>
+
+        <Publications />
 
       </div>
     </section>

@@ -10,12 +10,12 @@ export function useScrollReveal() {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            const reveals = entry.target.querySelectorAll('.reveal')
-            reveals.forEach((el) => el.classList.add('visible'))
+            // Mark the section, not each item, so items React adds or updates later stay visible
+            entry.target.classList.add('revealed')
           }
         })
       },
-      { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
+      { threshold: 0, rootMargin: '0px 0px -50px 0px' }
     )
 
     observer.observe(ref.current)

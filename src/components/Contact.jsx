@@ -1,5 +1,10 @@
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useScrollReveal } from '../hooks/useScrollReveal'
+import { CITATIONS, H_INDEX, SCHOLAR_URL } from '../publications'
+
+// Form ID from formspree.io: the last part of https://formspree.io/f/xxxxxxxx
+const FORMSPREE_ID = 'mjyrjbjr'
 
 const CONTACT_LINKS = [
   {
@@ -60,8 +65,8 @@ const CONTACT_LINKS = [
   {
     key: 'scholar',
     label: 'Google Scholar',
-    value: '245 citations · h-index 2',
-    href: 'https://scholar.google.com/citations?user=9IXe-1YAAAAJ&hl=en',
+    value: `${CITATIONS} citations · h-index ${H_INDEX}`,
+    href: SCHOLAR_URL,
     icon: (
       <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z" />
@@ -84,6 +89,29 @@ const CONTACT_LINKS = [
 export default function Contact() {
   const ref = useScrollReveal()
   const { t } = useTranslation()
+  const [status, setStatus] = useState('idle') // idle | sending | sent | error
+
+  const handleSubmit = async e => {
+    e.preventDefault()
+    if (status === 'sending') return
+    const form = e.currentTarget
+    setStatus('sending')
+    try {
+      if (!FORMSPREE_ID) throw new Error('FORMSPREE_ID is not set')
+      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form),
+      })
+      if (!res.ok) throw new Error(`Formspree returned ${res.status}`)
+      form.reset()
+      setStatus('sent')
+    } catch (err) {
+      console.error('Contact form:', err)
+      setStatus('error')
+    }
+  }
+
   const langList = t('contact.langList', { returnObjects: true })
 
   return (
@@ -207,12 +235,11 @@ export default function Contact() {
                 {t('contact.sendMessage')}
               </h3>
               <form
-                onSubmit={e => {
-                  e.preventDefault()
-                  alert('Thanks for reaching out! (Wire up to EmailJS or Formspree for live messages.)')
-                }}
+                onSubmit={handleSubmit}
                 className="space-y-4"
               >
+                {/* Spam trap: hidden from people, filled in by bots */}
+                <input type="text" name="_gotcha" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs text-slate-500 font-mono uppercase tracking-wider mb-2">
@@ -221,6 +248,7 @@ export default function Contact() {
                     <input
                       type="text"
                       required
+                      name="name"
                       placeholder={t('contact.form.namePlaceholder')}
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400/50 transition-all"
                     />
@@ -232,6 +260,7 @@ export default function Contact() {
                     <input
                       type="email"
                       required
+                      name="email"
                       placeholder={t('contact.form.emailPlaceholder')}
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400/50 transition-all"
                     />
@@ -244,6 +273,7 @@ export default function Contact() {
                   <input
                     type="text"
                     required
+                    name="subject"
                     placeholder={t('contact.form.subjectPlaceholder')}
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400/50 transition-all"
                   />
@@ -255,13 +285,27 @@ export default function Contact() {
                   <textarea
                     rows={6}
                     required
+                    name="message"
                     placeholder={t('contact.form.messagePlaceholder')}
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400/50 transition-all resize-none"
                   />
                 </div>
-                <button type="submit" className="btn-primary w-full">
-                  {t('contact.form.submit')}
+                <button
+                  type="submit"
+                  disabled={status === 'sending'}
+                  className="btn-primary w-full disabled:opacity-60 disabled:cursor-not-allowed"
+                >
+                  {t(status === 'sending' ? 'contact.form.sending' : 'contact.form.submit')}
                 </button>
+                <div role="status" className="text-sm text-center">
+                  {status === 'sent' && <p className="text-teal-400">{t('contact.form.sent')}</p>}
+                  {status === 'error' && (
+                    <p className="text-red-400">
+                      {t('contact.form.error')}{' '}
+                      <a href="mailto:sahed.fahad@gmail.com" className="underline">sahed.fahad@gmail.com</a>
+                    </p>
+                  )}
+                </div>
               </form>
             </div>
           </div>
