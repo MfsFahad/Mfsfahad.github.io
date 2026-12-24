@@ -2,6 +2,8 @@
 
 A modern, dark-mode portfolio website built with **React + Tailwind CSS + Vite**.
 
+**Live site:** https://mfsfahad.github.io/
+
 ## Tech Stack
 
 - ⚛️ React 18
@@ -18,7 +20,8 @@ A modern, dark-mode portfolio website built with **React + Tailwind CSS + Vite**
 - ✅ Glassmorphism cards with hover effects
 - ✅ Project filter by category
 - ✅ Education timeline
-- ✅ Contact form (wire up to EmailJS or Formspree)
+- ✅ English / Japanese language switch
+- 🚧 Contact form (design only, does not send messages yet)
 - ✅ Fully responsive (mobile-first)
 - ✅ SEO meta tags
 
@@ -32,7 +35,7 @@ A modern, dark-mode portfolio website built with **React + Tailwind CSS + Vite**
 
 ```bash
 # 1. Navigate into the portfolio folder
-cd fahad-portfolio
+cd portfolio-fahad-sahed
 
 # 2. Install dependencies
 npm install
@@ -49,31 +52,11 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 npm run build
 ```
 
-Static files will be in the `dist/` folder — ready to deploy to Vercel, Netlify, or GitHub Pages.
-
-## Customization Checklist
-
-- [ ] Replace `your.email@example.com` in `Contact.jsx` and `Footer.jsx`
-- [ ] Replace LinkedIn URL in `Contact.jsx` and `Footer.jsx`
-- [ ] Replace GitHub URL in `Contact.jsx` and `Footer.jsx`
-- [ ] Add your CV PDF to `public/cv.pdf` and update the download link in `Navbar.jsx`
-- [ ] Add a real profile photo — replace the `FS` initials in `About.jsx`
-- [ ] Update GitHub links in `Projects.jsx` when repos are ready
-- [ ] Wire up the contact form to [EmailJS](https://www.emailjs.com/) or [Formspree](https://formspree.io/)
+Static files will be in the `dist/` folder — ready to deploy to any static host.
 
 ## Deployment
 
-### Vercel (Recommended)
-```bash
-npm install -g vercel
-vercel
-```
-
-### GitHub Pages
-```bash
-npm run build
-# Push the dist/ folder to gh-pages branch
-```
+Every push to `main` builds the site and publishes it to GitHub Pages, using `.github/workflows/deploy.yml`.
 
 ## Project Structure
 
@@ -85,11 +68,14 @@ src/
 │   ├── About.jsx        # Story + profile card
 │   ├── Skills.jsx       # Skill bars + tech badges
 │   ├── Projects.jsx     # Filterable project grid
+│   ├── Research.jsx     # Research section
 │   ├── Education.jsx    # Timeline
+│   ├── Content.jsx      # YouTube channel + videos
 │   ├── Contact.jsx      # Form + social links
 │   └── Footer.jsx
 ├── hooks/
 │   └── useScrollReveal.js  # IntersectionObserver hook
+├── i18n/                # English and Japanese text
 ├── App.jsx
 ├── main.jsx
 └── index.css            # Tailwind + custom CSS
