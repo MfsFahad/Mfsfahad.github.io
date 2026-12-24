@@ -1,0 +1,258 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "research": "Research",
+    "education": "Education",
+    "content": "Content",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+  "hero": {
+    "badge": "Robotics Researcher @ TUAT · Tokyo, Japan",
+    "roles": [
+      "Robotics & Mechatronics Researcher",
+      "Digital Twin & Control Systems Developer",
+      "Interdisciplinary Researcher & Collaborator",
+      "MEXT Mentor & Part-time YouTuber",
+      "Car Enthusiast"
+    ],
+    "description": "Bridging the gap between intelligent algorithms and physical systems. Working at the frontier of <cv>Mechatronics</cv>, <ml>Control Engineering</ml>, and <rob>Robotics</rob> at TUAT.",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me",
+    "scroll": "Scroll",
+    "stats": [
+      { "value": "6", "label": "Publications" },
+      { "value": "279", "label": "Citations" },
+      { "value": "MEXT", "label": "Scholarship" },
+      { "value": "11th", "label": "IRDC 2023" }
+    ]
+  },
+  "about": {
+    "sectionLabel": "01 / About Me",
+    "titleLine1": "The Human Behind the",
+    "titleHighlight": "Algorithms",
+    "p1": "I'm <name>Md Fahad Sahed</name>, a Master's student at <tuatlink>Tokyo University of Agriculture and Technology (TUAT)</tuatlink>, <aislink>Dept. of Advanced Interdisciplinary Science</aislink>, specializing in robotics and mechatronics. My research focuses on <cyan>mobile robotic manipulators</cyan> and the integration of <cyan>digital twin technology</cyan> for real-time control, optimization, and intelligent task execution. In the lab, my work centers on implementing <cyan>impedance control</cyan> and digital twin frameworks on mobile manipulator platforms.",
+    "p2": "I hold a B.Sc. in <mtelink>Dept. of Mechatronics Engineering</mtelink> from <ruetlink>Rajshahi University of Engineering & Technology (RUET)</ruetlink>, Bangladesh (November 2023). Beyond the academic curriculum, I was actively involved in extracurricular projects, including <marslink>Mars rover design</marslink>, a student formula concept car, and various robotic systems. As <teal>Vice President of the Robotic Society of RUET</teal>, I organized multiple robotics competitions at both the local and national levels, helping foster a stronger robotics culture within the university and beyond. I also received a <violet>Best Volunteer Award</violet> during my undergraduate years.",
+    "p3": "My work has been recognized through several honors: the <mextlink>MEXT Scholarship</mextlink> for my graduate studies in Japan, two Technical Merit Scholarships during my bachelor's program, and an <teal>11th-place global finish</teal> in the <irdclink>International Rover Design Challenge (IRDC) 2023</irdclink>. To date, my research has resulted in 6 publications — 2 journal articles and 4 conference papers. I have also participated in the <cyan>FLOuRISH International Joint Program</cyan> at the <tumlink>Technical University of Munich</tumlink>, Germany. Additionally, I serve as a Teaching Assistant for the Communication Science course at TUAT, and as an academic advisor at <tachlink>Tachikawa Metropolitan High School</tachlink> in Tokyo.",
+    "p4": "Since October 2024, I have been mentoring students from various countries on academic and scholarship preparation. I also run <ytlink>Fahad's JapanXP | YouTube</ytlink>, a channel covering MEXT scholarship guidance, life in Japan, unboxing, and travel. I am currently seeking <violet>internship opportunities</violet> in robotics or automotive R&D, with long-term aspirations toward a Ph.D. or a research role at a leading robotics company.",
+    "info": {
+      "location": { "label": "Location", "value": "Tokyo, Japan" },
+      "institution": { "label": "Institution", "value": "Tokyo University of Agriculture and Technology" },
+      "level": { "label": "Level", "value": "Master's Student (M2)" },
+      "goal": { "label": "Goal", "value": "PhD / Robotics R&D" }
+    },
+    "card": {
+      "title": "Md Fahad Sahed",
+      "subtitle": "Robotics & Mechatronics Researcher",
+      "researchFocus": "Research Focus",
+      "openTo": "Open to Opportunities"
+    }
+  },
+  "skills": {
+    "sectionLabel": "02 / Skills",
+    "title": "Technical",
+    "titleHighlight": "Expertise",
+    "subtitle": "Tools and technologies built through hands-on robotics research at TUAT.",
+    "technologiesConcepts": "Technologies & Concepts",
+    "categories": {
+      "programming": "Programming",
+      "roboticsHardware": "Robotics & Hardware",
+      "simulationControl": "Simulation & Control"
+    },
+    "levels": {
+      "twoYrs": "2+ yrs",
+      "oneYr": "1+ yr",
+      "proficient": "Proficient",
+      "intermediate": "Intermediate",
+      "activeResearch": "Active Research"
+    }
+  },
+  "projects": {
+    "sectionLabel": "03 / Projects",
+    "title": "Featured",
+    "titleHighlight": "Work",
+    "subtitle": "Research and engineering projects spanning robotics, digital twins, and mechanical design.",
+    "filters": {
+      "all": "All",
+      "robotics": "Robotics",
+      "mechanicalDesign": "Mechanical Design"
+    },
+    "featured": "★ Featured",
+    "status": {
+      "active": "active",
+      "complete": "complete",
+      "planned": "planned"
+    },
+    "github": "GitHub",
+    "comingSoon": "Coming Soon",
+    "items": {
+      "mobileDT": {
+        "title": "Mobile Manipulator with Digital Twin",
+        "description": "Ongoing Master's research integrating Crane X7 manipulator and Vstone Megarover with digital twin technology. Implements velocity PID and impedance control for compliant interaction in mobile platforms, with simulation-to-real transfer via Genesis Simulator.",
+        "metrics": { "robot": "Robot", "sim": "Simulator", "type": "Type" }
+      },
+      "thesisDT": {
+        "title": "Digital Twin for Serial Manipulators",
+        "description": "Undergraduate thesis developing a ROS-based AI-assisted twin-sync mechanism to address temporal decay of actuator feedback, achieving optimal fidelity between digital twin and physical robot. Results published in Heliyon.",
+        "metrics": { "type": "Type", "tools": "Tools", "year": "Year" }
+      },
+      "marsRover": {
+        "title": "Mars Rover — Team Ogrodoot",
+        "description": "Designed a detailed Mars Rover for the International Rover Design Challenge 2021 & 2023 as CAD Team Leader. Achieved 11th place globally out of hundreds of international teams in IRDC 2023.",
+        "metrics": { "rank": "Global Rank", "event": "Event", "role": "Role" }
+      },
+      "formulaCar": {
+        "title": "Student Formula Concept Car",
+        "description": "Designed a concept formula racing car based on SAE (Society of Automotive Engineers) specifications using SolidWorks. Focused on chassis geometry, aerodynamics, and ergonomics.",
+        "metrics": { "spec": "Standard", "tool": "Tool", "year": "Year" }
+      },
+      "battlebot": {
+        "title": "Battlebot — Combat Robot",
+        "description": "Built a combat robot as part of a team to compete in a robot fighting competition. Designed and assembled a battle-ready robot with a focus on structural integrity, weapon systems, and competitive strategy.",
+        "metrics": { "type": "Type", "team": "Team", "event": "Event" }
+      },
+      "lfr": {
+        "title": "Line Following Robot (LFR)",
+        "description": "Designed and built an autonomous line-following robot using infrared sensors and PID control. Gained hands-on experience with embedded systems, sensor integration, and real-time control algorithms on Arduino.",
+        "metrics": { "type": "Type", "control": "Control", "platform": "Platform" }
+      }
+    }
+  },
+  "education": {
+    "sectionLabel": "05 / Education & Experience",
+    "title": "The",
+    "titleHighlight": "Journey",
+    "subtitle": "From foundational coursework to active research — a trajectory toward autonomous systems.",
+    "status": {
+      "active": "● Active",
+      "upcoming": "◈ Upcoming",
+      "complete": "✓ Complete"
+    },
+    "items": {
+      "masters": {
+        "role": "Master's Student (M2) — Robotics & Mechatronics",
+        "period": "Apr 2025 — Present",
+        "location": "Tokyo, Japan",
+        "description": "Master's degree in robotics and mechatronics at the Mizuuchi Laboratory. Research focuses on mobile robotic manipulators and digital twin technology for real-time control, optimization, and intelligent task execution.",
+        "highlights": [
+          "Lab: Mizuuchi Laboratory",
+          "Research: Mobile Robotic Manipulators & Digital Twin"
+        ]
+      },
+      "research": {
+        "role": "Research Student",
+        "period": "Oct 2024 — Mar 2025",
+        "location": "Tokyo, Japan",
+        "description": "Conducted pre-master's research in robotics and mechatronics at TUAT, building foundations in robotic systems, control theory, and lab integration before enrolling in the Master's program.",
+        "highlights": [
+          "YOLOX Object Detection implementation",
+          "Advanced data visualization work",
+          "Multi-dimensional analysis pipelines"
+        ]
+      },
+      "ruet": {
+        "role": "B.Sc. in Mechatronics Engineering",
+        "period": "Jan 2018 — Nov 2023",
+        "location": "Rajshahi, Bangladesh",
+        "description": "Bachelor's degree in Mechatronics Engineering, graduated First Class with CGPA 3.38/4.00. Focused on robotics, control systems, and mechanical design. Recipient of multiple Technical Merit Scholarships.",
+        "highlights": [
+          "Mars Rover — IRDC 2023, 11th Place Globally (Team Ogrodoot)",
+          "Thesis: Digital Twin for Serial Manipulators (Published in Heliyon)",
+          "Student Formula Concept Car (SAE specification)",
+          "Vice President, Robotic Society of RUET (2022–2023)"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "sectionLabel": "07 / Contact",
+    "title": "Let's",
+    "titleHighlight": "Connect",
+    "subtitle": "Open to research collaborations, academic discussions, and future opportunities in AI and robotics.",
+    "getInTouch": "Get in Touch",
+    "getInTouchDesc": "Whether you're interested in research collaboration, discussing AI/robotics projects, or exploring opportunities — I'd love to hear from you.",
+    "basedIn": "Based in Tokyo, Japan",
+    "campus": "TUAT — Research Campus",
+    "orcidScan": "Scan or click →",
+    "languages": "Languages",
+    "langList": [
+      { "flag": "🇧🇩", "name": "Bangla", "level": "Native" },
+      { "flag": "🇬🇧", "name": "English", "level": "Fluent" },
+      { "flag": "🇯🇵", "name": "Japanese", "level": "Conversational" }
+    ],
+    "sendMessage": "Send a Message",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "subjectPlaceholder": "Research collaboration, opportunity...",
+      "messagePlaceholder": "Tell me about your project or opportunity...",
+      "submit": "Send Message"
+    }
+  },
+  "research": {
+    "sectionLabel": "04 / Research",
+    "title": "Active",
+    "titleHighlight": "Research",
+    "subtitle": "Ongoing and published research at TUAT Mizuuchi Laboratory and RUET.",
+    "status": {
+      "active": "Active",
+      "published": "Published"
+    },
+    "mastersThesis": {
+      "label": "Master's Thesis — TUAT",
+      "institution": "Tokyo University of Agriculture and Technology · Mizuuchi Laboratory",
+      "period": "Apr 2025 – Present",
+      "title": "Impedance Tuning through the Velocity PID Gains of a Mobile Platform toward Compliant Cutting of Flexible Foam",
+      "description": "Master's research on compliant robotic interaction using a mobile manipulator platform (Crane X7 + Vstone Megarover 2.1), with a digital twin framework built in Genesis Simulator for simulation-to-real transfer. The thesis covers two research topics:",
+      "topic1": {
+        "label": "Research Topic 1",
+        "title": "Velocity PID Gain Tuning",
+        "description": "Tuning velocity PID controller gains to achieve compliant interaction behaviour on the mobile manipulator platform.",
+        "paperTitle": "Impedance Control by Velocity PID Controller: Compliant Interaction in Mobile Platforms",
+        "conference": "ROBOMECH 2026 (JSME) · First Author · Jun 29–Jul 1, 2026"
+      },
+      "topic2": {
+        "label": "Research Topic 2",
+        "title": "Compliant Cutting of Flexible Foam",
+        "description": "Applying impedance control to achieve safe, force-compliant cutting of flexible foam material using the mobile manipulator."
+      }
+    },
+    "undergradThesis": {
+      "label": "Undergraduate Thesis — RUET",
+      "title": "Digital Twin for Serial Manipulators",
+      "description": "Developed a ROS-based AI-assisted digital twin synchronisation mechanism for serial robotic manipulators, addressing temporal decay of actuator feedback signals. Published in Heliyon (Elsevier), 2023.",
+      "citation": "Heliyon (Elsevier) · 180+ Citations"
+    }
+  },
+  "content": {
+    "sectionLabel": "06 / Content",
+    "title": "Fahad's",
+    "titleHighlight": "JapanXP",
+    "subtitle": "Sharing life in Japan, MEXT scholarship guidance, and engineering experiences through YouTube.",
+    "channelDesc": "MEXT guidance · Life in Japan · Engineering · Travel",
+    "watchChannel": "Visit Channel",
+    "videos": [
+      {
+        "title": "How I Got the MEXT Scholarship",
+        "description": "A step-by-step breakdown of my MEXT scholarship journey — from the initial paperwork to arriving in Japan as a graduate researcher."
+      },
+      {
+        "title": "Life as an International Student at TUAT",
+        "description": "What it's really like studying robotics and mechatronics at a Japanese national university as a foreign student."
+      },
+      {
+        "title": "Robotics Lab Tour — Mizuuchi Laboratory",
+        "description": "A look inside our research lab, the mobile manipulator platform, and what a typical day of robotics research looks like."
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© {{year}} Fahad Sahed · Built with React + Tailwind"
+  }
+}
