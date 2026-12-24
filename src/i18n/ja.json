@@ -38,6 +38,15 @@
     "paperText": "ロボティクスにおけるデジタルツインに関する共著のレビュー論文。Heliyon、2023年。",
     "roverLabel": "世界11位 · IRDC 2023",
     "roverText": "国際ローバー設計チャレンジに向けたローバー設計で、CADチームのリーダーを務めました。",
+    "simulation": "シミュレーション",
+    "playVideo": "動画を再生",
+    "pauseVideo": "動画を一時停止",
+    "videoLabel": "移動台車に載ったロボットアームがボード上の長方形をなぞるシミュレーション",
+    "paperImageAlt": "Heliyonに掲載されたレビュー論文の1ページ目。クリックすると論文が開きます。",
+    "watchVideo": "動画を見る",
+    "openFacebook": "Facebookで開く",
+    "close": "閉じる",
+    "roverImageAlt": "チームOgrodootの火星探査ローバーと小型ローバーの3D設計図。クリックすると説明付きの全体図が開きます。",
     "projectsLink": "すべてのプロジェクトを見る"
   },
   "about": {
@@ -100,7 +109,7 @@
     "comingSoon": "近日公開",
     "items": {
       "mobileDT": {
-        "title": "モバイルマニピュレータとデジタルツイン",
+        "title": "Genesisシミュレータを用いたモバイルマニピュレーション",
         "description": "修士研究として、Crane X7マニピュレータとVstone Megaroverをデジタルツイン技術と統合。速度PID制御とインピーダンス制御によるコンプライアントインタラクションを実装し、Genesisシミュレータを用いたSim-to-Real転送を研究しています。",
         "metrics": { "robot": "ロボット", "sim": "シミュレータ", "type": "種別" }
       },

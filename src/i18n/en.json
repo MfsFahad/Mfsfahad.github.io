@@ -38,6 +38,15 @@
     "paperText": "A review article I co-authored on digital twins in robotics. Heliyon, 2023.",
     "roverLabel": "11th worldwide · IRDC 2023",
     "roverText": "I led the CAD team that designed our rover for the International Rover Design Challenge.",
+    "simulation": "Simulation",
+    "playVideo": "Play video",
+    "pauseVideo": "Pause video",
+    "videoLabel": "Simulation of a robot arm on a mobile base tracing a rectangle on a board",
+    "paperImageAlt": "First page of the review article in Heliyon. Opens the paper.",
+    "watchVideo": "Watch video",
+    "openFacebook": "Open on Facebook",
+    "close": "Close",
+    "roverImageAlt": "3D design of the Team Ogrodoot Mars rover and its daughter bot. Opens the full labelled picture.",
     "projectsLink": "See all projects"
   },
   "about": {
@@ -100,7 +109,7 @@
     "comingSoon": "Coming Soon",
     "items": {
       "mobileDT": {
-        "title": "Mobile Manipulator with Digital Twin",
+        "title": "Mobile Manipulation Using Genesis Simulator",
         "description": "Ongoing Master's research integrating Crane X7 manipulator and Vstone Megarover with digital twin technology. Implements velocity PID and impedance control for compliant interaction in mobile platforms, with simulation-to-real transfer via Genesis Simulator.",
         "metrics": { "robot": "Robot", "sim": "Simulator", "type": "Type" }
       },
