@@ -11,6 +11,12 @@
 
   html {
     scroll-behavior: smooth;
+    cursor: url('/cursor.svg') 4 3, url('/cursor.png') 4 3, auto;
+  }
+
+  a,
+  button:not(:disabled) {
+    cursor: url('/cursor-link.svg') 4 3, url('/cursor-link.png') 4 3, pointer;
   }
 
   body {
