@@ -1,5 +1,10 @@
+import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useScrollReveal } from '../hooks/useScrollReveal'
+import { TRAVELS } from '../travels'
+
+// Loaded only on this page, because the map data is large
+const TravelMap = lazy(() => import('./TravelMap'))
 
 const CHANNEL_URL = 'https://www.youtube.com/channel/UC9yrFk9tQNfgDz9byaZMzDw'
 
@@ -61,6 +66,17 @@ export default function BeyondResearch() {
               <h4 className="p-5 text-white font-semibold leading-snug">{title}</h4>
             </a>
           ))}
+        </div>
+
+        {/* Travel map */}
+        <div className="reveal mt-14">
+          <h3 className="font-display text-xl text-white font-bold mb-2">✈️ {t('beyond.travelTitle')}</h3>
+          <p className="text-slate-400 leading-relaxed mb-5">
+            {t('beyond.travelText', { countries: TRAVELS.length, places: TRAVELS.flatMap(c => c.places).length })}
+          </p>
+          <Suspense fallback={<div className="aspect-[1.1] sm:aspect-[2] rounded-2xl bg-navy-900" />}>
+            <TravelMap />
+          </Suspense>
         </div>
 
         {/* Mentoring */}
