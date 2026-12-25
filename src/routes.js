@@ -9,5 +9,5 @@ export const PAGES = [
   { key: 'contact', path: '/contact', title: 'Contact' },
 ]
 
-export const HOME_TITLE = 'Fahad Sahed | AI & Robotics Researcher'
+export const HOME_TITLE = 'Fahad Sahed | Robotics & Mechatronics Researcher'
 export const pageTitle = title => `${title} | Fahad Sahed`
