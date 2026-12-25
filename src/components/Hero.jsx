@@ -127,7 +127,7 @@ export default function Hero() {
           <div className="relative flex-shrink-0 animate-fade-in">
             <div className="w-28 h-28 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full p-[3px] bg-gradient-to-br from-cyan-400 via-violet-500 to-teal-400 glow-cyan">
               <img
-                src="/fahad.jpg"
+                src="/fahad-640.jpg"
                 alt="Md Fahad Sahed"
                 className="w-full h-full rounded-full object-cover object-top border-2 border-navy-950"
               />

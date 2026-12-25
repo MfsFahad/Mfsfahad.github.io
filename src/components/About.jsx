@@ -116,7 +116,7 @@ export default function About() {
 
                 <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-2xl p-[3px] bg-gradient-to-br from-cyan-400 via-violet-500 to-teal-400 mb-3 glow-cyan">
                   <img
-                    src="/fahad.jpg"
+                    src="/fahad-640.jpg"
                     alt="Md Fahad Sahed"
                     className="w-full h-full rounded-[14px] object-cover object-top"
                   />
