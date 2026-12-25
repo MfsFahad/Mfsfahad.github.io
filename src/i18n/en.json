@@ -19,7 +19,7 @@
       "Car Enthusiast"
     ],
     "description": "I'm a Master's student at TUAT, researching how <cv>mobile robot arms</cv> can touch and cut soft materials safely, using <ml>impedance control</ml> and <rob>simulation</rob>.",
-    "goal": "<b>Seeking internships</b> in robotics or automotive R&D. <b>Long-term goal:</b> a Ph.D. or research role.",
+    "goal": "<b>Seeking internships</b> in robotics or automotive R&D. <b>Long-term goal:</b> a Ph.D. on digital twin systems for robots, or a research role.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me",
     "stats": [
@@ -94,7 +94,7 @@
       "gazebo": "Simulating robot arms and mobile robots, testing ROS programs before using the real robot, and coursework.",
       "isaac": "Simulating my mobile manipulator and other robots, comparing simulators, and learning through practice.",
       "control": "Helping a mobile robot respond gently to contact. Presented at ROBOMECH 2026.",
-      "genesis": "Simulating the mobile manipulator and running experiments to validate my results.",
+      "genesis": "Simulating the mobile manipulator and validating my results. Now bringing in data from real robot experiments.",
       "robots": "The robot arm and mobile base used in my Master's research.",
       "ros2": "Part of my current robotics research at TUAT.",
       "ros": "Keeping a digital twin in sync with a real robot arm, for my undergraduate thesis.",
@@ -124,7 +124,7 @@
     "items": {
       "mobileDT": {
         "title": "Mobile Manipulation Using Genesis Simulator",
-        "description": "Ongoing Master's research integrating Crane X7 manipulator and Vstone Megarover with digital twin technology. Implements velocity PID and impedance control for compliant interaction in mobile platforms, with simulation-to-real transfer via Genesis Simulator.",
+        "description": "Ongoing Master's research integrating Crane X7 manipulator and Vstone Megarover with digital twin technology. Implements velocity PID and impedance control for compliant interaction in mobile platforms, and is now bringing data from real robot experiments into Genesis Simulator.",
         "metrics": { "robot": "Robot", "sim": "Simulator", "type": "Type" }
       },
       "thesisDT": {
@@ -245,12 +245,17 @@
     "readPaper": "Read paper",
     "citedBy": "Cited by {{count}}",
     "pubType": { "review": "Review article", "journal": "Journal article", "conference": "Conference paper" },
+    "nextGoal": {
+      "label": "Next Goal",
+      "title": "A Two-Way Digital Twin",
+      "description": "I am now bringing real robot data into the simulation (real-to-sim). My next step is to send simulation results back to the real robot (sim-to-real). In a Ph.D., I want to build a full digital twin, where the robot and its simulation keep improving each other."
+    },
     "mastersThesis": {
       "label": "Master's Thesis — TUAT",
       "institution": "Tokyo University of Agriculture and Technology · Mizuuchi Laboratory",
       "period": "Apr 2025 – Present",
-      "title": "Impedance Tuning through the Velocity PID Gains of a Mobile Platform toward Compliant Cutting of Flexible Foam",
-      "description": "Master's research on compliant robotic interaction using a mobile manipulator platform (Crane X7 + Vstone Megarover 2.1), with a digital twin framework built in Genesis Simulator for simulation-to-real transfer. The thesis covers two research topics:",
+      "title": "Impedance Tuning of a Mobile Platform through the Velocity PID Gains toward Compliant Cutting of Flexible Foam",
+      "description": "Master's research on compliant robotic interaction using a mobile manipulator platform (Crane X7 + Vstone Megarover 2.1), with ongoing work to bring data from real robot experiments into a Genesis simulation. The thesis covers two research topics:",
       "topic1": {
         "label": "Research Topic 1",
         "title": "Velocity PID Gain Tuning",

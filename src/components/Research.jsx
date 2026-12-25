@@ -111,6 +111,19 @@ export default function Research() {
 
               </div>
 
+              {/* Next goal */}
+              <div className="p-4 rounded-xl bg-violet-500/5 border border-violet-400/20 mb-5">
+                <p className="font-mono text-xs text-violet-400 uppercase tracking-wider mb-1">
+                  {t('research.nextGoal.label')}
+                </p>
+                <h4 className="text-white font-semibold text-sm mb-2">
+                  {t('research.nextGoal.title')}
+                </h4>
+                <p className="text-slate-400 text-xs leading-relaxed">
+                  {t('research.nextGoal.description')}
+                </p>
+              </div>
+
               {/* Tags */}
               <div className="flex flex-wrap gap-2">
                 {['ROS2', 'Impedance Control', 'Velocity PID', 'Digital Twin', 'Genesis Simulator', 'Crane X7', 'Megarover 2.1'].map(tag => (
