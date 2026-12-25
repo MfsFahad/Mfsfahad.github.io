@@ -64,6 +64,7 @@
       "goal": { "label": "Goal", "value": "PhD / Robotics R&D" }
     },
     "card": {
+      "photoCaption": "Freising, Germany, during the TUAT–TUM joint program",
       "title": "Md Fahad Sahed",
       "subtitle": "Robotics & Mechatronics Researcher",
       "researchFocus": "Research Focus",
@@ -74,19 +75,32 @@
     "sectionLabel": "02 / Skills",
     "title": "Technical",
     "titleHighlight": "Expertise",
-    "subtitle": "Tools and technologies built through hands-on robotics research at TUAT.",
-    "technologiesConcepts": "Technologies & Concepts",
-    "categories": {
-      "programming": "Programming",
-      "roboticsHardware": "Robotics & Hardware",
-      "simulationControl": "Simulation & Control"
+    "subtitle": "The tools I work with, and what I've used them for.",
+    "groups": {
+      "current": "Using now in my research",
+      "past": "Used in past projects",
+      "also": "Also worked with"
     },
-    "levels": {
-      "twoYrs": "2+ yrs",
-      "oneYr": "1+ yr",
-      "proficient": "Proficient",
-      "intermediate": "Intermediate",
-      "activeResearch": "Active Research"
+    "names": {
+      "control": "Impedance and PID control",
+      "depthCameras": "Depth cameras",
+      "forceSensing": "Force / torque sensing"
+    },
+    "uses": {
+      "python": "Writing robot control code, running simulations in Genesis, and analysing experiment data.",
+      "cpp": "Writing robot control programs, programming Arduino boards, and university coursework.",
+      "matlab": "Designing and tuning controllers, simulating robot motion, analysing experiment data, and university coursework.",
+      "fusion": "Designing the Mars rover, making parts for my Master's research, 3D printing, and university coursework.",
+      "gazebo": "Simulating robot arms and mobile robots, testing ROS programs before using the real robot, and coursework.",
+      "isaac": "Simulating my mobile manipulator and other robots, comparing simulators, and learning through practice.",
+      "control": "Helping a mobile robot respond gently to contact. Presented at ROBOMECH 2026.",
+      "genesis": "Simulating the mobile manipulator and running experiments to validate my results.",
+      "robots": "The robot arm and mobile base used in my Master's research.",
+      "ros2": "Part of my current robotics research at TUAT.",
+      "ros": "Keeping a digital twin in sync with a real robot arm, for my undergraduate thesis.",
+      "yolox": "Object detection, during my pre-Master's research at TUAT.",
+      "solidworks": "Designing a student formula concept car to SAE specifications.",
+      "arduino": "Building a line-following robot with infrared sensors and PID control."
     }
   },
   "projects": {

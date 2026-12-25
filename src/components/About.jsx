@@ -114,9 +114,14 @@ export default function About() {
                   <circle cx="100" cy="160" r="4" fill="#22d3ee" />
                 </svg>
 
-                <div className="w-24 h-24 rounded-2xl bg-gradient-to-br from-cyan-500 to-violet-600 flex items-center justify-center mb-6 glow-cyan">
-                  <span className="font-display text-white text-3xl font-bold">FS</span>
+                <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-2xl p-[3px] bg-gradient-to-br from-cyan-400 via-violet-500 to-teal-400 mb-3 glow-cyan">
+                  <img
+                    src="/fahad.jpg"
+                    alt="Md Fahad Sahed"
+                    className="w-full h-full rounded-[14px] object-cover object-top"
+                  />
                 </div>
+                <p className="text-xs text-slate-400 mb-6">📍 {t('about.card.photoCaption')}</p>
 
                 <h3 className="font-display text-xl text-white font-bold mb-1">{t('about.card.title')}</h3>
                 <p className="text-cyan-400 text-sm font-mono mb-6">{t('about.card.subtitle')}</p>
@@ -126,21 +131,13 @@ export default function About() {
                     {t('about.card.researchFocus')}
                   </p>
                   {[
-                    { label: 'Mobile Manipulator', pct: 90, color: 'from-cyan-500 to-cyan-300' },
-                    { label: 'Control Engineering (Compliance / Impedance Control)', pct: 85, color: 'from-teal-500 to-teal-300' },
-                    { label: 'Digital Twin Technology', pct: 75, color: 'from-violet-500 to-violet-300' },
-                  ].map(({ label, pct, color }) => (
-                    <div key={label}>
-                      <div className="flex justify-between text-sm mb-1">
-                        <span className="text-slate-300 font-medium">{label}</span>
-                        <span className="text-slate-500 font-mono">{pct}%</span>
-                      </div>
-                      <div className="h-1.5 bg-white/5 rounded-full overflow-hidden">
-                        <div
-                          className={`h-full rounded-full bg-gradient-to-r ${color}`}
-                          style={{ width: `${pct}%` }}
-                        />
-                      </div>
+                    { label: 'Mobile Manipulator', color: 'bg-cyan-400' },
+                    { label: 'Control Engineering (Compliance / Impedance Control)', color: 'bg-teal-400' },
+                    { label: 'Digital Twin Technology', color: 'bg-violet-400' },
+                  ].map(({ label, color }) => (
+                    <div key={label} className="flex items-start gap-3 text-sm">
+                      <span className={`mt-1.5 w-2 h-2 rounded-full flex-shrink-0 ${color}`} />
+                      <span className="text-slate-300 font-medium">{label}</span>
                     </div>
                   ))}
                 </div>

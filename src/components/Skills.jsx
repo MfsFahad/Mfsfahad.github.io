@@ -1,88 +1,49 @@
 import { useTranslation } from 'react-i18next'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
-const SKILL_GROUPS = [
-  {
-    categoryKey: 'programming',
-    icon: '💻',
-    color: 'cyan',
-    skills: [
-      { name: 'ROS2', level: 82, yearsKey: 'activeResearch' },
-      { name: 'MATLAB / Simulink', level: 85, yearsKey: 'twoYrs' },
-      { name: 'Python', level: 75, yearsKey: 'oneYr' },
-      { name: 'C++', level: 65, yearsKey: 'intermediate' },
-    ],
-  },
-  {
-    categoryKey: 'roboticsHardware',
-    icon: '🤖',
-    color: 'violet',
-    skills: [
-      { name: 'Crane X7 Manipulator', level: 80, yearsKey: 'activeResearch' },
-      { name: 'Vstone Megarover 2.1', level: 78, yearsKey: 'activeResearch' },
-      { name: 'CAD (Fusion360 / SolidWorks)', level: 72, yearsKey: 'proficient' },
-      { name: 'Arduino', level: 70, yearsKey: 'proficient' },
-    ],
-  },
-  {
-    categoryKey: 'simulationControl',
-    icon: '⚙️',
-    color: 'teal',
-    skills: [
-      { name: 'Gazebo', level: 75, yearsKey: 'proficient' },
-      { name: 'Genesis Simulator', level: 72, yearsKey: 'activeResearch' },
-      { name: 'Isaac Sim', level: 65, yearsKey: 'intermediate' },
-      { name: 'Impedance / PID Control', level: 80, yearsKey: 'proficient' },
-    ],
-  },
+// Each skill says what it was used for. The descriptions are in src/i18n (skills.uses).
+const CURRENT = [
+  { id: 'control' },
+  { id: 'robots', name: 'Crane X7 + Vstone Megarover 2.1' },
+  { id: 'python', name: 'Python' },
+  { id: 'cpp', name: 'C++' },
+  { id: 'ros2', name: 'ROS2' },
+  { id: 'matlab', name: 'MATLAB / Simulink' },
+  { id: 'genesis', name: 'Genesis Simulator' },
+  { id: 'fusion', name: 'Fusion 360' },
 ]
 
-const TECH_BADGES = [
-  { name: 'ROS2', tag: 'primary' },
-  { name: 'MATLAB', tag: 'primary' },
-  { name: 'Simulink', tag: 'primary' },
-  { name: 'Python', tag: 'primary' },
-  { name: 'Genesis Simulator', tag: 'highlight' },
-  { name: 'Digital Twin', tag: 'highlight' },
-  { name: 'C++', tag: 'secondary' },
-  { name: 'Gazebo', tag: 'secondary' },
-  { name: 'Isaac Sim', tag: 'secondary' },
-  { name: 'Crane X7', tag: 'secondary' },
-  { name: 'Megarover 2.1', tag: 'secondary' },
-  { name: 'Mobile Manipulation', tag: 'secondary' },
-  { name: 'Impedance Control', tag: 'secondary' },
-  { name: 'Velocity PID', tag: 'secondary' },
-  { name: 'Fusion360', tag: 'muted' },
-  { name: 'SolidWorks', tag: 'muted' },
-  { name: 'Arduino', tag: 'muted' },
-  { name: 'Force / Torque Sensing', tag: 'muted' },
-  { name: 'Depth Cameras', tag: 'muted' },
-  { name: 'LiDAR', tag: 'muted' },
+const PAST = [
+  { id: 'ros', name: 'ROS' },
+  { id: 'gazebo', name: 'Gazebo' },
+  { id: 'isaac', name: 'Isaac Sim' },
+  { id: 'yolox', name: 'YOLOX' },
+  { id: 'solidworks', name: 'SolidWorks' },
+  { id: 'arduino', name: 'Arduino' },
 ]
 
-function SkillBar({ name, level, years, color }) {
-  const colorMap = {
-    cyan: 'from-cyan-500 to-cyan-300',
-    violet: 'from-violet-500 to-violet-300',
-    teal: 'from-teal-500 to-teal-300',
-  }
+// Shown by name only. To describe one, move it to a list above and add its text to skills.uses.
+const ALSO = ['LiDAR']
+const ALSO_TRANSLATED = ['depthCameras', 'forceSensing']
+
+const STYLES = {
+  cyan: { title: 'text-cyan-400', card: 'border-l-cyan-400' },
+  violet: { title: 'text-violet-400', card: 'border-l-violet-400' },
+}
+
+function SkillList({ title, items, color }) {
+  const { t } = useTranslation()
   return (
-    <div className="mb-4">
-      <div className="flex justify-between items-center mb-1.5">
-        <div>
-          <span className="text-sm text-white font-medium">{name}</span>
-          <span className="text-xs text-slate-500 ml-2 font-mono">{years}</span>
-        </div>
-        <span className={`text-xs font-mono text-${color === 'cyan' ? 'cyan' : color === 'violet' ? 'violet' : 'teal'}-400`}>
-          {level}%
-        </span>
-      </div>
-      <div className="h-1.5 bg-white/5 rounded-full overflow-hidden">
-        <div
-          className={`h-full rounded-full bg-gradient-to-r ${colorMap[color]} transition-all duration-1000`}
-          style={{ width: `${level}%` }}
-        />
-      </div>
+    <div className="reveal mb-12">
+      <h3 className={`font-display text-base font-bold mb-5 ${STYLES[color].title}`}>{title}</h3>
+      <ul className="grid sm:grid-cols-2 gap-4">
+        {items.map(({ id, name }) => (
+          <li key={id} className={`glass-card p-5 border-l-4 ${STYLES[color].card}`}>
+            <p className="text-white font-semibold">{name ?? t(`skills.names.${id}`)}</p>
+            <p className="mt-1 text-sm text-slate-400 leading-relaxed">{t(`skills.uses.${id}`)}</p>
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }
@@ -90,12 +51,13 @@ function SkillBar({ name, level, years, color }) {
 export default function Skills() {
   const ref = useScrollReveal()
   const { t } = useTranslation()
+  const also = [...ALSO, ...ALSO_TRANSLATED.map(id => t(`skills.names.${id}`))]
 
   return (
     <section id="skills" className="py-32 relative" ref={ref}>
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-navy-900/30 to-transparent" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <p className="reveal font-mono text-cyan-400 text-sm uppercase tracking-widest mb-3">
             {t('skills.sectionLabel')}
@@ -108,56 +70,18 @@ export default function Skills() {
           </p>
         </div>
 
-        {/* Skill groups */}
-        <div className="grid md:grid-cols-3 gap-6 mb-16">
-          {SKILL_GROUPS.map(({ categoryKey, icon, color, skills }) => (
-            <div key={categoryKey} className="reveal glass-card-hover p-6">
-              <div className="flex items-center gap-3 mb-6">
-                <div className={`w-10 h-10 rounded-xl flex items-center justify-center text-lg
-                  ${color === 'cyan' ? 'bg-cyan-400/10' : color === 'violet' ? 'bg-violet-500/10' : 'bg-teal-500/10'}`}>
-                  {icon}
-                </div>
-                <h3 className={`font-display text-sm font-bold uppercase tracking-wider
-                  ${color === 'cyan' ? 'text-cyan-400' : color === 'violet' ? 'text-violet-400' : 'text-teal-400'}`}>
-                  {t(`skills.categories.${categoryKey}`)}
-                </h3>
-              </div>
-              {skills.map(s => (
-                <SkillBar
-                  key={s.name}
-                  name={s.name}
-                  level={s.level}
-                  years={t(`skills.levels.${s.yearsKey}`)}
-                  color={color}
-                />
-              ))}
-            </div>
-          ))}
-        </div>
+        <SkillList title={t('skills.groups.current')} items={CURRENT} color="cyan" />
+        <SkillList title={t('skills.groups.past')} items={PAST} color="violet" />
 
-        {/* Tech badge cloud */}
-        <div className="reveal text-center">
-          <p className="text-sm text-slate-500 font-mono uppercase tracking-wider mb-6">
-            {t('skills.technologiesConcepts')}
-          </p>
-          <div className="flex flex-wrap justify-center gap-3">
-            {TECH_BADGES.map(({ name, tag }) => {
-              const styles = {
-                primary: 'bg-cyan-400/15 text-cyan-300 border-cyan-400/40',
-                highlight: 'bg-violet-500/15 text-violet-300 border-violet-500/40',
-                secondary: 'bg-white/5 text-slate-300 border-white/10 hover:border-cyan-400/30 hover:text-cyan-300',
-                muted: 'bg-white/3 text-slate-400 border-white/5 hover:border-white/15',
-              }
-              return (
-                <span
-                  key={name}
-                  className={`px-3 py-1.5 rounded-lg border text-sm font-mono transition-all duration-200 cursor-default ${styles[tag]}`}
-                >
-                  {name}
-                </span>
-              )
-            })}
-          </div>
+        <div className="reveal">
+          <h3 className="font-display text-base font-bold mb-5 text-teal-400">{t('skills.groups.also')}</h3>
+          <ul className="flex flex-wrap gap-3">
+            {also.map(name => (
+              <li key={name} className="px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 text-sm text-slate-300">
+                {name}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
