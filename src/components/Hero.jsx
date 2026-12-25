@@ -143,8 +143,12 @@ export default function Hero() {
 
             {/* Name */}
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight animate-slide-up">
-              FAHAD <span className="gradient-text text-glow-cyan">SAHED</span>
+              MD FAHAD <span className="gradient-text text-glow-cyan">SAHED</span>
             </h1>
+            {/* Name in katakana, Japanese site only */}
+            {t('hero.nameReading') && (
+              <p className="mt-2 text-base sm:text-lg text-slate-300 tracking-wider">{t('hero.nameReading')}</p>
+            )}
 
             {/* Role - typing effect */}
             <div className="h-10 flex items-center justify-center md:justify-start mt-2 mb-3">

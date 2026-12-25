@@ -10,6 +10,7 @@
     "downloadCV": "履歴書をダウンロード"
   },
   "hero": {
+    "nameReading": "シャヘド モハメド ファハド",
     "badge": "ロボティクス研究者 @ TUAT · 東京、日本",
     "roles": [
       "ロボティクス・メカトロニクス研究者",
@@ -287,6 +288,6 @@
     "mentoringText": "2024年10月から、ボランティアのメンターとして、さまざまな国の学生のMEXT奨学金申請と進学準備をサポートしています。"
   },
   "footer": {
-    "copyright": "© {{year}} Fahad Sahed · React + Tailwindで構築"
+    "copyright": "© {{year}} Md Fahad Sahed · React + Tailwindで構築"
   }
 }

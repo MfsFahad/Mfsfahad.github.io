@@ -124,6 +124,9 @@ export default function About() {
                 <p className="text-xs text-slate-400 mb-6">📍 {t('about.card.photoCaption')}</p>
 
                 <h3 className="font-display text-xl text-white font-bold mb-1">{t('about.card.title')}</h3>
+                {t('hero.nameReading') && (
+                  <p className="text-sm text-slate-300 mb-1">{t('hero.nameReading')}</p>
+                )}
                 <p className="text-cyan-400 text-sm font-mono mb-6">{t('about.card.subtitle')}</p>
 
                 <div className="space-y-3">

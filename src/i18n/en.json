@@ -10,6 +10,7 @@
     "downloadCV": "Download CV"
   },
   "hero": {
+    "nameReading": "",
     "badge": "Robotics Researcher @ TUAT · Tokyo, Japan",
     "roles": [
       "Robotics & Mechatronics Researcher",
@@ -287,6 +288,6 @@
     "mentoringText": "Since October 2024, I have been a volunteer mentor for students from various countries, helping with MEXT scholarship applications and academic preparation."
   },
   "footer": {
-    "copyright": "© {{year}} Fahad Sahed · Built with React + Tailwind"
+    "copyright": "© {{year}} Md Fahad Sahed · Built with React + Tailwind"
   }
 }
