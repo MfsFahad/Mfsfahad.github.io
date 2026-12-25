@@ -114,14 +114,14 @@ export default function Hero() {
   }, [])
 
   return (
-    <section id="hero" className="relative min-h-[88vh] flex items-center justify-center overflow-hidden grid-bg">
+    <section id="hero" className="relative flex items-center justify-center overflow-hidden grid-bg">
       <canvas ref={canvasRef} className="absolute inset-0 z-0" />
 
       <div className="absolute top-1/4 left-1/4 w-96 h-96 orb opacity-20" style={{ background: 'radial-gradient(circle, #22d3ee, transparent)' }} />
       <div className="absolute bottom-1/4 right-1/4 w-80 h-80 orb opacity-15" style={{ background: 'radial-gradient(circle, #8b5cf6, transparent)', animationDelay: '3s' }} />
       <div className="absolute top-1/2 right-1/3 w-64 h-64 orb opacity-10" style={{ background: 'radial-gradient(circle, #2dd4bf, transparent)', animationDelay: '5s' }} />
 
-      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-6">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-4">
         <div className="flex flex-col md:flex-row items-center gap-6 md:gap-14 text-center md:text-left">
           {/* Profile photo */}
           <div className="relative flex-shrink-0 animate-fade-in">
@@ -162,15 +162,6 @@ export default function Hero() {
                 }}
               />
             </p>
-
-            {/* Key facts */}
-            <ul className="flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-1.5 mt-4 text-sm text-slate-300">
-              <li>🎓 {t('about.info.level.value')}</li>
-              <li className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-                {t('about.card.openTo')}
-              </li>
-            </ul>
 
             {/* CTA Buttons */}
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 mt-6">

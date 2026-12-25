@@ -56,7 +56,7 @@ export default function SelectedWork() {
   ]
 
   return (
-    <section id="selected-work" className="relative py-12" ref={ref}>
+    <section id="selected-work" className="relative pt-6 pb-12" ref={ref}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="reveal font-display text-2xl font-bold text-white mb-6">{t('home.title')}</h2>
         <div className="grid md:grid-cols-3 gap-5">
