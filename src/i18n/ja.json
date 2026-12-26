@@ -301,6 +301,8 @@
     "travelChoose": "国を選ぶ",
     "travelWorld": "すべての国",
     "travelMapLabel": "訪れた場所の地図",
+    "travelError": "地図を読み込めませんでした。ページを再読み込みしてください。",
+    "travelReload": "再読み込み",
     "travelGoogle": "Googleマップで開く",
     "travelHint": "国を選び、次に都市を選ぶと、地図に表示されます。",
     "travelCount_other": "{{country}}：{{count}}か所",

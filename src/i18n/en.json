@@ -301,6 +301,8 @@
     "travelChoose": "Choose a country",
     "travelWorld": "All countries",
     "travelMapLabel": "Map of places I have visited",
+    "travelError": "The map could not load. Please reload the page.",
+    "travelReload": "Reload",
     "travelGoogle": "Open in Google Maps",
     "travelHint": "Choose a country, then a city, to see it on the map.",
     "travelCount_one": "{{count}} place in {{country}}",

@@ -3,8 +3,26 @@ import { useTranslation } from 'react-i18next'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import { TRAVELS } from '../travels'
 
+// Shown in place of the map if its file cannot load, for example when the connection is weak
+// or the site was updated while the page was open. Without it, the whole site would go blank.
+function MapError() {
+  const { t } = useTranslation()
+  return (
+    <div data-map-error className="aspect-[1.1] sm:aspect-[2] rounded-2xl bg-navy-900 border border-white/10 flex flex-col items-center justify-center gap-4 p-6 text-center">
+      <p className="text-slate-300">{t('beyond.travelError')}</p>
+      <button
+        type="button"
+        onClick={() => window.location.reload()}
+        className="px-4 py-2 rounded-lg border border-cyan-400/50 text-cyan-400 text-sm font-semibold hover:bg-cyan-400/10 transition-colors"
+      >
+        {t('beyond.travelReload')}
+      </button>
+    </div>
+  )
+}
+
 // Loaded only on this page, because the map data is large
-const TravelMap = lazy(() => import('./TravelMap'))
+const TravelMap = lazy(() => import('./TravelMap').catch(() => ({ default: MapError })))
 
 const CHANNEL_URL = 'https://www.youtube.com/channel/UC9yrFk9tQNfgDz9byaZMzDw'
 
