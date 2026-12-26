@@ -32,7 +32,7 @@ export default function SelectedWork() {
       image: '/heliyon-2023-first-page.jpg',
       imageLink: DIGITAL_TWIN_REVIEW.url,
       imageAlt: t('home.paperImageAlt'),
-      imageClass: 'object-contain p-3 bg-gradient-to-br from-violet-600/40 to-navy-900',
+      imageClass: 'object-cover object-top',
       credit: '© 2023 The Authors, Heliyon (Elsevier), CC BY-NC-ND 4.0',
       label: t('home.paperLabel', { count: DIGITAL_TWIN_REVIEW.citations }),
       title: DIGITAL_TWIN_REVIEW.title,

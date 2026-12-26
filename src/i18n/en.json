@@ -156,7 +156,7 @@
     }
   },
   "education": {
-    "sectionLabel": "05 / Education & Experience",
+    "sectionLabel": "05 / Education",
     "title": "The",
     "titleHighlight": "Journey",
     "subtitle": "From foundational coursework to active research — a trajectory toward autonomous systems.",
@@ -182,7 +182,6 @@
         "location": "Tokyo, Japan",
         "description": "Conducted pre-master's research in robotics and mechatronics at TUAT, building foundations in robotic systems, control theory, and lab integration before enrolling in the Master's program.",
         "highlights": [
-          "YOLOX Object Detection implementation",
           "Advanced data visualization work",
           "Multi-dimensional analysis pipelines"
         ]

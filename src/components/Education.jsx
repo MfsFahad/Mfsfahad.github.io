@@ -105,7 +105,7 @@ export default function Education() {
                     </div>
 
                     <div className={`glass-card-hover p-6 flex-1 border ${c.border}`}>
-                      <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
+                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4 mb-4">
                         <div>
                           <p className={`font-mono text-xs uppercase tracking-wider mb-1 ${c.title}`}>
                             {item.short} · {location}
@@ -113,7 +113,7 @@ export default function Education() {
                           <h3 className="font-display text-lg text-white font-bold">{role}</h3>
                           <p className="text-sm text-slate-400 mt-0.5">{item.institution}</p>
                         </div>
-                        <div className="flex flex-col items-end gap-2">
+                        <div className="flex sm:flex-col items-center sm:items-end gap-2 flex-shrink-0 whitespace-nowrap">
                           <span className="text-xs font-mono text-slate-500 bg-white/5 px-2 py-1 rounded">
                             {period}
                           </span>
