@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { PUBLICATIONS, SCHOLAR_URL } from '../publications'
+import PaperDetails from './PaperDetails'
 
 export default function Publications() {
   const { t } = useTranslation()
@@ -13,7 +14,7 @@ export default function Publications() {
         </a>
       </div>
       <ol className="space-y-3">
-        {PUBLICATIONS.map(({ title, authors, venue, year, type, citations, url }) => (
+        {PUBLICATIONS.map(({ title, authors, venue, year, type, citations, url, details }) => (
           <li key={title} className="glass-card p-5">
             <div className="flex flex-wrap items-center gap-2 mb-2 text-xs font-mono">
               <span className="tag-violet">{t(`research.pubType.${type}`)}</span>
@@ -27,6 +28,7 @@ export default function Publications() {
                 {t('research.readPaper')} ↗
               </a>
             )}
+            {details && <PaperDetails {...details} />}
           </li>
         ))}
       </ol>

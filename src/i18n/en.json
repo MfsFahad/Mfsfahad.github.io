@@ -244,6 +244,19 @@
     },
     "publications": "Publications",
     "readPaper": "Read paper",
+    "details": "Details",
+    "summary": "In short",
+    "authors": "Authors",
+    "keywords": "Keywords",
+    "abstract": "Abstract",
+    "figures": "Key figures",
+    "paperDetails": {
+      "digitalTwin": {
+        "summary": "We reviewed how digital twins, virtual copies connected to real robots, are used in robotics. Human-robot interaction and industrial robotics are studied the most, while space, soft and medical robotics get much less attention. We also propose a framework that links a robot and its digital twin through AI, virtual reality and a fast blockchain network.",
+        "fig4Alt": "Chart of digital twin research by area: human-robot interaction 37.6%, industrial robotics 36.1%, medical and rehabilitation 10.6%, others 5.9%, soft robotics 5.5%, space robotics 4.3%. Opens the full picture.",
+        "fig12Alt": "Diagram of the proposed framework: a physical robot, its digital twin, a VR headset and gloves exchange data through an AI-assisted sync, connected to a fast blockchain network. Opens the full picture."
+      }
+    },
     "citedBy": "Cited by {{count}}",
     "pubType": { "review": "Review article", "journal": "Journal article", "conference": "Conference paper" },
     "nextGoal": {
