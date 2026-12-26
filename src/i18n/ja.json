@@ -309,6 +309,7 @@
     "mentoringText": "2024年10月から、ボランティアのメンターとして、さまざまな国の学生のMEXT奨学金申請と進学準備をサポートしています。"
   },
   "footer": {
-    "copyright": "© {{year}} Md Fahad Sahed · React + Tailwindで構築"
+    "copyright": "© {{year}} Md Fahad Sahed · React + Tailwindで構築",
+    "updated": "最終更新：{{date}}"
   }
 }

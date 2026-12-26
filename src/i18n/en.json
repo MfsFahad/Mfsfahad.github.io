@@ -310,6 +310,7 @@
     "mentoringText": "Since October 2024, I have been a volunteer mentor for students from various countries, helping with MEXT scholarship applications and academic preparation."
   },
   "footer": {
-    "copyright": "© {{year}} Md Fahad Sahed · Built with React + Tailwind"
+    "copyright": "© {{year}} Md Fahad Sahed · Built with React + Tailwind",
+    "updated": "Last updated: {{date}}"
   }
 }

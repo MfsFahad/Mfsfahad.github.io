@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next'
 
 export default function Footer() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const updated = new Date(__BUILD_DATE__).toLocaleDateString(i18n.language, { year: 'numeric', month: 'long', timeZone: 'Asia/Tokyo' })
 
   return (
     <footer className="border-t border-white/5 py-6 relative">
@@ -20,6 +21,7 @@ export default function Footer() {
           {/* Copyright */}
           <p className="text-slate-600 text-sm font-mono text-center">
             {t('footer.copyright', { year: new Date().getFullYear() })}
+            <span className="block mt-1 text-xs text-slate-500">{t('footer.updated', { date: updated })}</span>
           </p>
 
           {/* Socials */}

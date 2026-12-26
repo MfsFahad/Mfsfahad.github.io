@@ -26,4 +26,8 @@ function staticPages() {
   }
 }
 
-export default defineConfig({ plugins: [react(), staticPages()] })
+export default defineConfig({
+  // Set each time the site is built. The footer shows it as "Last updated".
+  define: { __BUILD_DATE__: JSON.stringify(new Date().toISOString()) },
+  plugins: [react(), staticPages()],
+})
